@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sam's website</title> 
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Sam</h1>
+            <p><script>
+                 var hour = new Date().getHours();
+                 if (hour < 12) {
+                    document.write("Good morning, welcome to my page!");
+                 } else if (hour < 18) {
+                   document.write("Good afternoon, welcome to my page!");
+                 } else {
+                   document.write("Good evening, welcome to my page!");
+                }
+            </script></p>
+        </header>
+
+        <main>
+            <section1>
+            <h2>About me</h2>
+            <p>Hi! My name is Sam, I'm a computer science student at BYU with a passion for learning.
+             I spent around 12 years in the <strong>Middle East</strong>, which of course had an impact
+             how I view the world.</p>
+
+            </section1>
+
+            <section2>
+                <h2>Interests</h2>
+                <p>I love to <em>read</em>- though mostly non-fiction. I also like to write and
+                learn things on my own terms.</p>
+            </section2>
+        </main>
+    
+        <footer>
+            <p>Made by Sam</p>
+        </footer>
+    </body>
+</html>
